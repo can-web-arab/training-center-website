@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>برامجنا - المركز العربي الكندي للتدريب والتنمية</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ====================== الهيدر ====================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#C8102E;">
+  <div class="container">
+    <!-- اللوجو -->
+    <a class="navbar-brand fw-bold d-flex align-items-center ms-lg-auto" href="#">
+      <img src="assets/images/logo.png" alt="Logo" height="40" class="ms-2 logo1">
+     
+    </a>
+
+    <!-- زر الهامبرغر (يظهر فقط على الموبايل) -->
+    <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- ✅ احذف القائمة الأفقية العادية إذا تريد فقط offcanvas -->
+    <!-- ✅ أو لو تريد الاثنين، لا تكرر نفس الروابط هنا -->
+    <!-- هنا اخترت offcanvas فقط بدون قائمة ثانية -->
+
+    <!-- القائمة الجانبية للموبايل -->
+    <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNavbar">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">القائمة</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item"><a class="nav-link active" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">من نحن</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">برامجنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="clients.html">عملاؤنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">المدونة</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+
+  <!-- ====================== السلايدر ====================== -->
+  <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <!-- الشريحة الأولى -->
+      <div class="carousel-item active">
+        <img src="assets/images/slider3.jpg" class="d-block w-100" alt="صورة 1">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+          <!-- <h5>نص ترحيبي مميز</h5> -->
+          <p>نساعدك في تطوير مهاراتك القيادية والإدارية.</p>
+        </div>
+      </div>
+
+      <!-- الشريحة الثانية -->
+      <div class="carousel-item">
+        <img src="assets/images/slider1.jpg" class="d-block w-100" alt="صورة 2">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+          <h5>برامج تدريبية احترافية</h5>
+          <p>نقدم لك محتوى مصمم خصيصًا لاحتياجاتك.</p>
+        </div>
+      </div>
+
+      <!-- الشريحة الثالثة -->
+      <div class="carousel-item">
+        <img src="assets/images/slider2.jpg" class="d-block w-100" alt="صورة 3">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+          <h5>خبرات دولية</h5>
+          <p>مدربون بخبرات عالمية ومحلية.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- أزرار التنقل -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">السابق</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">التالي</span>
+    </button>
+  </div>
+
+  
+
+
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="fw-bold mb-4 text-center" style="color:#C8102E;">برامجنا المميزة</h2>
+    <div class="row g-4">
+
+      <!-- القيادة والإدارة -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/management.jpg" class="card-img-top" alt="القيادة والإدارة">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">القيادة والإدارة</h5>
+            <p class="card-text">
+              نهدف من خلال هذا البرنامج إلى تمكين القادة والمدراء من اكتساب مهارات متقدمة في التفكير الاستراتيجي، وإدارة التغيير، واتخاذ القرار في بيئات عمل معقدة. يتضمن البرنامج ورش عمل تفاعلية، ومحاكاة لحالات حقيقية، مع تطبيقات على أدوات التخطيط القيادي، وتحليل السيناريوهات، وبناء فرق عالية الأداء.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- المالية والمحاسبة -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/finance.jpeg" class="card-img-top" alt="المالية والمحاسبة">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">المالية والمحاسبة</h5>
+            <p class="card-text">
+              يركز هذا البرنامج على تطوير فهم عميق للمفاهيم المالية الأساسية مثل إعداد الميزانيات، والتحليل المالي، وإدارة التدفقات النقدية. كما يشمل التدريب على استخدام أنظمة المحاسبة الحديثة، والتعامل مع التدقيق الداخلي والخارجي، بما يعزز قدرة المشاركين على اتخاذ قرارات مالية مستنيرة تساهم في استدامة مؤسساتهم.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- الموارد البشرية -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/hr.jpg" class="card-img-top" alt="الموارد البشرية">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">الموارد البشرية</h5>
+            <p class="card-text">
+              يُعدّ هذا البرنامج منصة متكاملة لتأهيل محترفي الموارد البشرية في إدارة رأس المال البشري، من التوظيف والتخطيط وحتى تقييم الأداء وتطوير المسار المهني. يشمل البرنامج أحدث الاتجاهات في التحول الرقمي للموارد البشرية، وتحسين تجربة الموظف، وتحقيق التوازن بين الأهداف المؤسسية واحتياجات الأفراد.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- المشاريع والعقود والمشتريات -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/project.jpg" class="card-img-top" alt="المشاريع والعقود والمشتريات">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">المشاريع والعقود والمشتريات</h5>
+            <p class="card-text">
+              هذا البرنامج يزود المشاركين بالمعرفة والمهارات اللازمة لإدارة دورة حياة المشاريع من البداية إلى النهاية، بما في ذلك التخطيط، والجدولة، والتحكم في التكاليف، وإدارة المخاطر. كما يغطي موضوعات متقدمة في إدارة العقود، والتفاوض مع الموردين، وتطوير استراتيجيات الشراء الذكي.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- العلاقات العامة وخدمة العملاء -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/pr.jpg" class="card-img-top" alt="العلاقات العامة وخدمة العملاء">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">العلاقات العامة وخدمة العملاء</h5>
+            <p class="card-text">
+              نهدف إلى تمكين المشاركين من احتراف مهارات الاتصال المؤسسي وإدارة الصورة العامة للمنظمة. يشمل التدريب استراتيجيات التعامل مع الإعلام، وتنظيم الفعاليات، وبناء الحملات الترويجية، إضافة إلى تطوير مهارات خدمة العملاء وتحويل التحديات إلى فرص لتعزيز الولاء.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- الهندسة والنفط والغاز -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/engineering.jpg" class="card-img-top" alt="الهندسة والنفط والغاز">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">الهندسة والنفط والغاز</h5>
+            <p class="card-text">
+              برنامج تقني متقدم يركز على مفاهيم استكشاف وإنتاج النفط والغاز، إضافة إلى تقنيات الهندسة الصناعية وهندسة الصيانة. يشمل التدريب أدوات حديثة في تحليل الأعطال، وإدارة الأصول، والسلامة الصناعية، وهو مثالي للمهندسين والفنيين العاملين في القطاعات الصناعية والطاقة.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- الصحة والسلامة والأمن -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/health.jpg" class="card-img-top" alt="الصحة والسلامة والأمن">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">الصحة والسلامة والأمن</h5>
+            <p class="card-text">
+              يقدم البرنامج تدريباً عملياً على تنفيذ خطط السلامة المهنية، والاستجابة للطوارئ، وإدارة المخاطر في بيئات العمل المختلفة. كما يشمل ورش عمل في الإسعافات الأولية، والسلامة الكيميائية، وإجراءات الأمن المؤسسي، مما يجعله مناسبًا للمشرفين ومسؤولي السلامة والأمن.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<!-- ====================== الفوتر ====================== -->
+<footer class="text-white pt-5 pb-3 mt-5" style="background-color:#C8102E;">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      <div class="col-md-4 mb-4">
+        <h4 class="fw-bold mb-3">المركز العربي الكندي</h4>
+        <p>منصة تدريبية احترافية تهدف إلى تطوير مهارات القيادة والإدارة وتقديم برامج مخصصة لكافة القطاعات.</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold mb-3">روابط سريعة</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="index.html" class="text-white text-decoration-none">الرئيسية</a></li>
+          <li class="mb-2"><a href="about.html" class="text-white text-decoration-none">من نحن</a></li>
+          <li class="mb-2"><a href="services.html" class="text-white text-decoration-none">برامجنا</a></li>
+          <li class="mb-2"><a href="clients.html" class="text-white text-decoration-none">عملاؤنا</a></li>
+          <li class="mb-2"><a href="blog.html" class="text-white text-decoration-none">المدونة</a></li>
+          <li class="mb-2"><a href="contact.html" class="text-white text-decoration-none">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold mb-3">تواصل معنا</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2">📞 +1 234 567 890</li>
+          <li class="mb-2">✉️can.arab@torontomail.com</li>
+          <li class="mb-2">📍 كندا – تورونتو</li>
+        </ul>
+        <div class="mt-3">
+          <a href="#" class="text-white fs-4 me-3"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white fs-4 me-3"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-white fs-4 me-3"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white fs-4"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="border-light">
+    <p class="text-center mb-0">© 2025 جميع الحقوق محفوظة - المركز العربي الكندي للتدريب والتنمية</p>
+  </div>
+</footer>
+
+
+
+
+
+  <!-- ====================== ملفات الجافاسكربت ====================== -->
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

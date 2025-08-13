@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>برامجنا - المركز العربي الكندي للتدريب والتنمية</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+ <nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#C8102E;">
+  <div class="container">
+    <!-- اللوجو -->
+    <a class="navbar-brand fw-bold d-flex align-items-center ms-lg-auto" href="#">
+      <img src="assets/images/logo.png" alt="Logo" height="40" class="ms-2 logo1">
+     
+    </a>
+
+    <!-- زر الهامبرغر (يظهر فقط على الموبايل) -->
+    <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- ✅ احذف القائمة الأفقية العادية إذا تريد فقط offcanvas -->
+    <!-- ✅ أو لو تريد الاثنين، لا تكرر نفس الروابط هنا -->
+    <!-- هنا اخترت offcanvas فقط بدون قائمة ثانية -->
+
+    <!-- القائمة الجانبية للموبايل -->
+    <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNavbar">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">القائمة</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item"><a class="nav-link active" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">من نحن</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">برامجنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="clients.html">عملاؤنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">المدونة</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- بانر -->
+<section class="text-center d-flex align-items-center justify-content-center"
+         style="
+           background: linear-gradient(rgba(200,16,46,0.6), rgba(200,16,46,0.6)),
+                       url('assets/images/banar.jpeg') center/cover no-repeat;
+           height: 300px;
+         ">
+  <div>
+    <h1 class="fw-bold mb-3 text-white">🌟 برامجنا التدريبية</h1>
+    <p class="lead text-white">نأخذك نحو التميز مع أقوى البرامج المعتمدة</p>
+    <a href="#programs" class="btn btn-light btn-lg mt-3">اكتشف الآن</a>
+  </div>
+</section>
+
+
+<!-- مقدمة -->
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-3" style="color:#C8102E;">اكتشف برامجنا التدريبية</h2>
+    <p class="lead">
+      نقدم لك باقة مميزة من البرامج المصممة خصيصًا لتطوير مهاراتك القيادية والإدارية،
+      مع شرح تفصيلي لكل برنامج لتختار ما يناسبك.
+    </p>
+  </div>
+</section>
+
+<!-- كروت البرامج -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- القيادة والإدارة -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/management.jpg" class="card-img-top" alt="القيادة والإدارة">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">القيادة والإدارة</h5>
+            <p class="card-text">دورات تدمج منهجيات استراتيجية وتطبيقات عملية لنجاح المؤسسات.</p>
+            <button class="btn btn-outline-danger" data-bs-toggle="collapse" data-bs-target="#collapseManagement">
+              <i class="bi bi-plus-lg"></i> اقرأ المزيد
+            </button>
+            <div class="collapse mt-3" id="collapseManagement">
+              <div class="card card-body border-danger">
+يهدف هذا البرنامج إلى تمكين القادة والمديرين من اكتساب مهارات قيادية متقدمة، مثل إدارة فرق العمل عالية الأداء، وضع الخطط الاستراتيجية، التعامل مع الأزمات، وتحفيز الموظفين.
+يتناول البرنامج أيضًا أحدث الاتجاهات في القيادة التحويلية والقيادة الموقفية، مع تدريبات عملية على إدارة التغيير وصنع القرار في بيئات العمل المعقدة.
+النتيجة المتوقعة: القدرة على قيادة المؤسسة نحو أهدافها بثقة واحترافية.              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- المالية والمحاسبة -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/finance.jpeg" class="card-img-top" alt="المالية والمحاسبة">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">المالية والمحاسبة</h5>
+            <p class="card-text">تطوير مهارات التخطيط المالي واستراتيجيات الميزانية والتحكم.</p>
+            <button class="btn btn-outline-danger" data-bs-toggle="collapse" data-bs-target="#collapseFinance">
+              <i class="bi bi-plus-lg"></i> اقرأ المزيد
+            </button>
+            <div class="collapse mt-3" id="collapseFinance">
+              <div class="card card-body border-danger">
+يركز هذا البرنامج على تطوير مهارات التخطيط المالي والتحليل الاستراتيجي للموازنات والتقارير المالية.
+يتعلم المشاركون كيفية تحليل البيانات المالية، إعداد الميزانيات السنوية، تصميم خطط تقشف أو توسع، وفهم المعايير الدولية للمحاسبة (IFRS).
+النتيجة المتوقعة: تحسين أداء المؤسسة المالي ورفع كفاءتها التشغيلية.              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- الموارد البشرية -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/hr.jpg" class="card-img-top" alt="الموارد البشرية">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">الموارد البشرية</h5>
+            <p class="card-text">دورات في إدارة الموارد البشرية ورأس المال البشري وورش العمل.</p>
+            <button class="btn btn-outline-danger" data-bs-toggle="collapse" data-bs-target="#collapseHR">
+              <i class="bi bi-plus-lg"></i> اقرأ المزيد
+            </button>
+            <div class="collapse mt-3" id="collapseHR">
+              <div class="card card-body border-danger">
+يتناول البرنامج أسس إدارة الموارد البشرية الحديثة، بما في ذلك التخطيط للقوى العاملة، تطوير الكفاءات، تصميم سياسات التدريب والتحفيز.
+يشمل البرنامج ورش عمل لتطبيق مفاهيم إدارة الأداء، استراتيجيات الاحتفاظ بالموظفين، وإنشاء بيئة عمل جاذبة.
+النتيجة المتوقعة: فرق عمل متماسكة وأكثر إنتاجية، وتحقيق رضا وظيفي مرتفع.              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- المشاريع والعقود والمشتريات -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/project.jpg" class="card-img-top" alt="المشاريع والعقود والمشتريات">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">المشاريع والعقود والمشتريات</h5>
+            <p class="card-text">دورات متخصصة في إدارة المشاريع والعقود وسلاسل الإمداد.</p>
+            <button class="btn btn-outline-danger" data-bs-toggle="collapse" data-bs-target="#collapseProject">
+              <i class="bi bi-plus-lg"></i> اقرأ المزيد
+            </button>
+            <div class="collapse mt-3" id="collapseProject">
+              <div class="card card-body border-danger">
+يستعرض هذا البرنامج أفضل الممارسات العالمية في إدارة المشاريع، بدءًا من التخطيط والتنفيذ وصولًا إلى الإغلاق.
+يتعلم المشاركون إعداد العقود، التفاوض عليها، إدارة المخاطر، ووضع استراتيجيات شراء وتوريد فعالة لضمان تخفيض التكاليف ورفع جودة الخدمات.
+النتيجة المتوقعة: القدرة على إنجاز المشاريع في الوقت المحدد وضمن الميزانية المقررة              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- العلاقات العامة وخدمة العملاء -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/pr.jpg" class="card-img-top" alt="العلاقات العامة وخدمة العملاء">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">العلاقات العامة وخدمة العملاء</h5>
+            <p class="card-text">مهارات الاتصال وخدمة العملاء وإدارة العلاقات الإعلامية.</p>
+            <button class="btn btn-outline-danger" data-bs-toggle="collapse" data-bs-target="#collapsePR">
+              <i class="bi bi-plus-lg"></i> اقرأ المزيد
+            </button>
+            <div class="collapse mt-3" id="collapsePR">
+              <div class="card card-body border-danger">
+
+يركز البرنامج على مهارات الاتصال الفعّال وبناء العلاقات الإيجابية مع العملاء والجمهور.
+يتضمن تدريبات على إدارة الأزمات الإعلامية، تنظيم الحملات الدعائية، إنشاء محتوى إعلامي جذاب، وتحسين تجربة العملاء بما يرفع من ولائهم.
+النتيجة المتوقعة: صورة ذهنية قوية للمؤسسة وزيادة ثقة العملاء.              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- الهندسة والنفط والغاز -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/engineering.jpg" class="card-img-top" alt="الهندسة والنفط والغاز">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">الهندسة والنفط والغاز</h5>
+            <p class="card-text">برامج في استكشاف النفط والغاز والهندسة والصيانة.</p>
+            <button class="btn btn-outline-danger" data-bs-toggle="collapse" data-bs-target="#collapseEng">
+              <i class="bi bi-plus-lg"></i> اقرأ المزيد
+            </button>
+            <div class="collapse mt-3" id="collapseEng">
+              <div class="card card-body border-danger">
+يتناول البرنامج المفاهيم التقنية الأساسية والمتقدمة في صناعات النفط والغاز والهندسة، بما في ذلك تقنيات الاستكشاف والحفر والإنتاج.
+يتعلم المشاركون إدارة عمليات الصيانة، تقليل المخاطر البيئية، واستخدام أحدث التقنيات لرفع كفاءة التشغيل.
+النتيجة المتوقعة: كوادر تقنية قادرة على الإسهام في استدامة الموارد وتحسين الإنتاجية              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- الصحة والسلامة والأمن -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="assets/images/health.jpg" class="card-img-top" alt="الصحة والسلامة والأمن">
+          <div class="card-body">
+            <h5 class="card-title fw-bold" style="color:#C8102E;">الصحة والسلامة والأمن</h5>
+            <p class="card-text">دورات في الإسعافات الأولية والسلامة والأمن وجودة التدريب.</p>
+            <button class="btn btn-outline-danger" data-bs-toggle="collapse" data-bs-target="#collapseHealth">
+              <i class="bi bi-plus-lg"></i> اقرأ المزيد
+            </button>
+            <div class="collapse mt-3" id="collapseHealth">
+              <div class="card card-body border-danger">
+يركز البرنامج على إدارة بيئة العمل الآمنة والصحية، من خلال الإجراءات الوقائية، الإسعافات الأولية، خطط الطوارئ، والتدريب على معايير السلامة الدولية.
+يشمل سيناريوهات عملية للتعامل مع الحوادث والأزمات، وتقنيات تقييم المخاطر في مواقع العمل.
+النتيجة المتوقعة: تقليل الحوادث والإصابات وتحقيق أعلى معايير السلامة المؤسسية.              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5 bg-light text-end">
+  <div class="container">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3">
+
+      <!-- الإدارة المالية والمحاسبة -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm small">
+          <div class="card-body">
+            <h6 class="fw-bold text-dark">
+              <span style="color:#C8102E;">الإدارة المالية  والمحاسبة</span>
+            </h6>
+            <p class="text-dark small">تعلم أدوات الإدارة المالية والمحاسبة الحديثة لتعزيز الكفاءة وتحقيق الاستدامة المالية.</p>
+            <button class="btn btn-sm w-100 text-white" style="background-color: #C8102E;" data-bs-toggle="collapse" data-bs-target="#course1">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="course1">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc1">التحليل المالي المتقدم – دبي – 5 أغسطس 2025</li>
+                <div class="collapse small text-muted px-3" id="desc1">يغطي هذا الكورس أدوات التحليل المالي المتقدمة لتقييم الأداء المالي.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc2">إدارة الموازنات – لندن – 12 أغسطس 2025</li>
+                <div class="collapse small text-muted px-3" id="desc2">يتناول هذا البرنامج إعداد وتنفيذ الموازنات بكفاءة عالية.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc3">المحاسبة الدولية – كوالالمبور – 19 أغسطس 2025</li>
+                <div class="collapse small text-muted px-3" id="desc3">يشرح معايير المحاسبة الدولية IFRS وتطبيقاتها.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc4">تدقيق الحسابات – روما – 26 أغسطس 2025</li>
+                <div class="collapse small text-muted px-3" id="desc4">يركز على تقنيات تدقيق الحسابات الداخلية والخارجية.</div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- الموارد البشرية وتطوير المواهب -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm small">
+          <div class="card-body">
+            <h6 class="fw-bold text-dark">
+              <span style="color:#C8102E;">الموارد البشرية وتطوير المواهب</span>
+            </h6>
+            <p class="text-dark small">بناء بيئة عمل فعالة عبر استراتيجيات حديثة لإدارة وتطوير الأفراد.</p>
+            <button class="btn btn-sm w-100 text-white" style="background-color: #C8102E;" data-bs-toggle="collapse" data-bs-target="#course2">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="course2">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc5">إدارة الأداء – أنقرة – 1 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc5">تعلم تقنيات تقييم وتحسين أداء الموظفين.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc6">استقطاب الكفاءات – فيينا – 8 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc6">استراتيجيات جذب واستبقاء أفضل الكفاءات.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc7">التطوير الوظيفي – دبي – 15 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc7">خطط تطوير المسارات المهنية للموظفين.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc8">إدارة التدريب – لندن – 22 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc8">تصميم وتنفيذ برامج تدريب فعالة.</div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- إدارة المشاريع والبرامج -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm small">
+          <div class="card-body">
+            <h6 class="fw-bold text-dark">
+              <span style="color:#C8102E;">إدارة المشاريع والبرامج</span> 
+            </h6>
+            <p class="text-dark small">تقنيات حديثة في إدارة المشاريع لتحقيق الأهداف ضمن الوقت والتكلفة.</p>
+            <button class="btn btn-sm w-100 text-white" style="background-color: #C8102E;" data-bs-toggle="collapse" data-bs-target="#course3">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="course3">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc9">أساسيات PMP – كوالالمبور – 3 أكتوبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc9">مقدمة في منهجية PMI لإدارة المشاريع الاحترافية.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc10">إدارة المخاطر في المشاريع – روما – 10 أكتوبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc10">كيفية التنبؤ بالمخاطر وتخفيفها في المشاريع.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc11">إدارة الجودة – دبي – 17 أكتوبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc11">تطبيقات الجودة في المشاريع لضمان تسليم فعال.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc12">التخطيط الزمني – لندن – 24 أكتوبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc12">تقنيات الجدولة الزمنية وإدارة الجداول الحرجة.</div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- التسويق والمبيعات -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm small">
+          <div class="card-body">
+            <h6 class="fw-bold text-dark">
+              <span style="color:#C8102E;">التسويق والمبيعات</span> 
+            </h6>
+            <p class="text-dark small">تعرف على استراتيجيات التسويق الحديثة وأساليب البيع الفعالة.</p>
+            <button class="btn btn-sm w-100 text-white" style="background-color: #C8102E;" data-bs-toggle="collapse" data-bs-target="#course4">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="course4">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc13">تسويق المحتوى – باريس – 1 نوفمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc13">كيفية استخدام المحتوى لبناء الثقة وجذب العملاء.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc14">إستراتيجيات البيع – فيينا – 8 نوفمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc14">استراتيجيات وتقنيات إغلاق الصفقات بنجاح.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc15">تحليلات السوق – دبي – 15 نوفمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc15">تحليل اتجاهات السوق لاتخاذ قرارات تسويقية أفضل.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc16">التفاوض التجاري – لندن – 22 نوفمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc16">مهارات التفاوض الاحترافي وتحقيق أقصى فائدة.</div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<section class="py-5 bg-light text-end" id="section-energy">
+  <div class="container">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3">
+
+      <!-- الطاقة المتجددة والاستدامة -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm small">
+          <div class="card-body">
+            <h6 class="fw-bold" style="color: #C8102E;">الطاقة المتجددة والاستدامة</h6>
+            <p class="text-dark small">تعرف على تقنيات الطاقة النظيفة والاستدامة في المشاريع.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#energyCourses">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="energyCourses">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc17">الاستدامة المؤسسية - دبي - 3 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc17">مفاهيم وتقنيات تطبيق الاستدامة داخل المؤسسات.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc18">الطاقة الشمسية المتقدمة - أنقرة - 10 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc18">استكشاف حلول وتقنيات الطاقة الشمسية الحديثة.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc19">إدارة مشاريع الطاقة - لندن - 17 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc19">كيفية إدارة المشاريع في قطاع الطاقة بكفاءة.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc20">تحليل تكلفة الطاقة الخضراء - كوالالمبور - 24 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc20">تحليل مالي واقتصادي لمشاريع الطاقة المستدامة.</div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- التخطيط الحضري والمدن الذكية -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm small">
+          <div class="card-body">
+            <h6 class="fw-bold" style="color: #C8102E;">التخطيط الحضري والمدن الذكية</h6>
+            <p class="text-dark small">تعلم تصميم المدن الذكية وتخطيط البنى التحتية.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#urbanCourses">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="urbanCourses">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc21">أساسيات التخطيط الحضري - عمان - 4 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc21">مفاهيم وأسس التخطيط العمراني الحديث.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc22">تخطيط النقل الذكي - الرباط - 11 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc22">تصميم شبكات النقل الذكي باستخدام التكنولوجيا.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc23">المدن الذكية: البنية الرقمية - اسطنبول - 18 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc23">تطبيقات البنية التحتية الرقمية في المدن الذكية.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc24">نظم GIS للتخطيط الحضري - القاهرة - 25 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc24">استخدام نظم المعلومات الجغرافية في التخطيط الحضري.</div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- الخدمات المالية والمصرفية والتأمين -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm small">
+          <div class="card-body">
+            <h6 class="fw-bold" style="color: #C8102E;">الخدمات المالية والمصرفية والتأمين (BFSI)</h6>
+            <p class="text-dark small">فهم قطاع BFSI واستراتيجيات التمويل وإدارة المخاطر.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#bfsiCourses">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="bfsiCourses">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc25">تحليل الجرائم المالية - فيينا - 28 يوليو 2025</li>
+                <div class="collapse small text-muted px-3" id="desc25">كشف ومنع الجرائم المالية باستخدام تحليلات متقدمة.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc26">إدارة المحافظ النشطة - لندن - 28 يوليو 2025</li>
+                <div class="collapse small text-muted px-3" id="desc26">استراتيجيات إدارة محافظ استثمارية فعالة.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc27">الأسواق السلعية - كوالالمبور - 28 يوليو 2025</li>
+                <div class="collapse small text-muted px-3" id="desc27">تحليل وتداول السلع في الأسواق العالمية.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc28">العملة الرقمية للبنوك المركزية - روما - 28 يوليو 2025</li>
+                <div class="collapse small text-muted px-3" id="desc28">مقدمة عن العملات الرقمية وتأثيرها على الأنظمة المالية.</div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GRC -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm small">
+          <div class="card-body">
+            <h6 class="fw-bold" style="color: #C8102E;">حوكمة وإدارة المخاطر والامتثال (GRC)</h6>
+            <p class="text-dark small">استراتيجيات حوكمة الشركات وتقليل المخاطر وتحقيق الامتثال.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#grcCourses">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="grcCourses">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc29">التدقيق الداخلي والامتثال - باريس - 2 أغسطس 2025</li>
+                <div class="collapse small text-muted px-3" id="desc29">مبادئ وإجراءات التدقيق الداخلي لتحقيق الامتثال.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc30">حوكمة الشركات الحديثة - لندن - 9 أغسطس 2025</li>
+                <div class="collapse small text-muted px-3" id="desc30">نماذج وتطبيقات الحوكمة المؤسسية الحديثة.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc31">نظم إدارة المخاطر المؤسسية - جدة - 16 أغسطس 2025</li>
+                <div class="collapse small text-muted px-3" id="desc31">أساليب تحليل وإدارة المخاطر المؤسسية بفعالية.</div>
+
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc32">المعايير العالمية للامتثال - دبي - 23 أغسطس 2025</li>
+                <div class="collapse small text-muted px-3" id="desc32">تطبيق المعايير الدولية لضمان الامتثال التشريعي.</div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<section class="py-5 bg-light text-end" id="energy-gas">
+  <div class="container">
+    <div class="row row-cols-1 row-cols-md-4 g-3">
+
+      <!-- إدارة الطاقة والنفط والغاز -->
+      <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <h6 class="card-title fw-bold" style="color: #C8102E;">إدارة الطاقة والنفط والغاز</h6>
+            <p class="card-text small">استكشاف آليات وأساليب إدارة الطاقة وقطاع النفط والغاز في الأسواق العالمية.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#energy1">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="energy1">
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc1">إدارة الطاقة المتكاملة – دبي – 5 أغسطس 2025</li>
+                <div class="collapse small text-muted px-3" id="desc1">برنامج متكامل يركز على استراتيجيات إدارة الطاقة بكفاءة واستدامة.</div>
+
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc2">النفط والغاز: الاقتصاد والسياسة – لندن – 12 أغسطس 2025</li>
+                <div class="collapse small text-muted px-3" id="desc2">تحليل تأثير العوامل الاقتصادية والسياسية على أسواق النفط والغاز.</div>
+
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc3">التكرير والنقل البحري – كوالالمبور – 19 أغسطس 2025</li>
+                <div class="collapse small text-muted px-3" id="desc3">تعرف على عمليات التكرير وتقنيات النقل البحري للموارد النفطية.</div>
+
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc4">الطاقة والاستدامة البيئية – روما – 26 أغسطس 2025</li>
+                <div class="collapse small text-muted px-3" id="desc4">ممارسات وتقنيات إدارة الطاقة الصديقة للبيئة.</div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- الصحة والسلامة والبيئة -->
+      <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <h6 class="card-title fw-bold" style="color: #C8102E;">الصحة والسلامة والبيئة</h6>
+            <p class="card-text small">تطبيق المعايير الدولية لإدارة الصحة المهنية والسلامة والبيئة في بيئة العمل.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#hse1">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="hse1">
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc5">تدقيق السلامة المهنية – فيينا – 2 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc5">إجراءات تدقيق السلامة والامتثال لمعايير السلامة الدولية.</div>
+
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc6">إدارة المخاطر البيئية – لندن – 9 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc6">استراتيجيات تقليل الأثر البيئي وتحقيق التوازن مع الإنتاجية.</div>
+
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc7">الصحة المهنية المتقدمة – دبي – 16 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc7">تقييم المخاطر الصحية وتطبيق نظم وقائية للسلامة المهنية.</div>
+
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc8">أنظمة HSE العالمية – باريس – 23 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc8">الإلمام بأنظمة HSE العالمية وتنفيذها في المشاريع الصناعية.</div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- المؤتمرات والفعاليات -->
+      <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <h6 class="card-title fw-bold" style="color: #C8102E;">المؤتمرات والفعاليات</h6>
+            <p class="card-text small">تنظيم وإدارة المؤتمرات والفعاليات الدولية باحترافية.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#conf1">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="conf1">
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc9">إدارة الفعاليات العالمية – دبي – 30 سبتمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc9">أساسيات تخطيط وتنفيذ الفعاليات والمؤتمرات الدولية.</div>
+
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc10">تخطيط المؤتمرات الدولية – باريس – 7 أكتوبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc10">منهجيات تنظيم مؤتمرات ذات حضور عالمي بجودة عالية.</div>
+
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc11">تنظيم المعارض التجارية – لندن – 14 أكتوبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc11">آليات جذب العارضين والزوار وترويج المنتجات والخدمات.</div>
+
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc12">استراتيجيات التسويق للفعاليات – روما – 21 أكتوبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc12">تسويق الفعاليات باستخدام الأدوات الرقمية والإعلامية.</div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- الجودة والتدقيق وضبط الأداء -->
+      <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+          <div class="card-body">
+            <h6 class="card-title fw-bold" style="color: #C8102E;">الجودة والتدقيق وضبط الأداء</h6>
+            <p class="card-text small">تعلم تطبيقات إدارة الجودة وتدقيق الأداء المؤسسي وفق المعايير الحديثة.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#quality1">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="quality1">
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc13">مقدمة في الجودة الشاملة – كوالالمبور – 28 أكتوبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc13">مبادئ الجودة الشاملة وتطبيقاتها في المؤسسات الحديثة.</div>
+
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc14">تدقيق الأداء المؤسسي – فيينا – 4 نوفمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc14">تحليل أداء الإدارات ووضع آليات التحسين المستمر.</div>
+
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc15">إدارة المخاطر والجودة – دبي – 11 نوفمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc15">دمج سياسات الجودة مع إدارة المخاطر المؤسسية.</div>
+
+                <li class="list-group-item small" data-bs-toggle="collapse" data-bs-target="#desc16">مواصفات ISO وآليات التدقيق – لندن – 18 نوفمبر 2025</li>
+                <div class="collapse small text-muted px-3" id="desc16">التعرف على المواصفات الدولية ISO وتطبيق التدقيق الداخلي.</div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section class="py-5 bg-light" id="programs-section-3">
+  <div class="container">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3">
+
+      <!-- إدارة الصحة والسلامة والبيئة -->
+      <div class="col">
+        <div class="card h-100 shadow-sm border-0 small">
+          <div class="card-body">
+            <h6 class="card-title fw-bold" style="color:#C8102E;">إدارة الصحة والسلامة والبيئة</h6>
+            <p class="card-text">تعرف على أساليب إدارة الصحة والسلامة في بيئة العمل وتقليل المخاطر.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#courses-hse"> <i class="bi bi-calendar-event"></i> انظر إلى الكورسات </button>
+            <div class="collapse mt-2" id="courses-hse">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-hse1">السلامة المهنية المتقدمة – دبي – 2 سبتمبر 2025</li>
+                <div class="collapse" id="desc-hse1">
+                  <div class="p-2 text-muted small">تعلم الأسس المتقدمة لحماية الموظفين والبيئة من المخاطر المهنية.</div>
+                </div>
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-hse2">الاستجابة للطوارئ – لندن – 9 سبتمبر 2025</li>
+                <div class="collapse" id="desc-hse2">
+                  <div class="p-2 text-muted small">تطوير مهارات التخطيط والاستجابة للحوادث المفاجئة والطوارئ البيئية.</div>
+                </div>
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-hse3">التفتيش البيئي – أنقرة – 16 سبتمبر 2025</li>
+                <div class="collapse" id="desc-hse3">
+                  <div class="p-2 text-muted small">استكشاف طرق التفتيش البيئي ورصد المخالفات ومعايير السلامة البيئية.</div>
+                </div>
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-hse4">تقييم المخاطر البيئية – الرياض – 23 سبتمبر 2025</li>
+                <div class="collapse" id="desc-hse4">
+                  <div class="p-2 text-muted small">تقييم وتحليل مخاطر الأنشطة الصناعية وتأثيرها على البيئة المحيطة.</div>
+                </div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- تنظيم المؤتمرات والفعاليات -->
+      <div class="col">
+        <div class="card h-100 shadow-sm border-0 small">
+          <div class="card-body">
+            <h6 class="card-title fw-bold" style="color:#C8102E;">تنظيم المؤتمرات والفعاليات</h6>
+            <p class="card-text">اكتسب مهارات تخطيط وتنظيم المؤتمرات والفعاليات العالمية.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#courses-conferences"> <i class="bi bi-calendar-event"></i> انظر إلى الكورسات </button>
+            <div class="collapse mt-2" id="courses-conferences">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-conf1">تخطيط الأحداث الكبرى – باريس – 4 سبتمبر 2025</li>
+                <div class="collapse" id="desc-conf1">
+                  <div class="p-2 text-muted small">أساسيات تخطيط الأحداث الكبيرة والمعارض والمنتديات الدولية.</div>
+                </div>
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-conf2">إدارة الفعاليات المتكاملة – إسطنبول – 11 سبتمبر 2025</li>
+                <div class="collapse" id="desc-conf2">
+                  <div class="p-2 text-muted small">مفاهيم تخطيط وتنفيذ فعاليات متكاملة تضمن تجربة فريدة للحضور.</div>
+                </div>
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-conf3">البروتوكول والمراسم – الدوحة – 18 سبتمبر 2025</li>
+                <div class="collapse" id="desc-conf3">
+                  <div class="p-2 text-muted small">فنون تنظيم المراسم الرسمية والبروتوكولات الخاصة بالضيوف المهمين.</div>
+                </div>
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-conf4">العلاقات العامة في المؤتمرات – عمان – 25 سبتمبر 2025</li>
+                <div class="collapse" id="desc-conf4">
+                  <div class="p-2 text-muted small">تعلم دور العلاقات العامة والتواصل الفعال في المؤتمرات العالمية.</div>
+                </div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- الجودة والتدقيق -->
+      <div class="col">
+        <div class="card h-100 shadow-sm border-0 small">
+          <div class="card-body">
+            <h6 class="card-title fw-bold" style="color:#C8102E;">الجودة والتدقيق</h6>
+            <p class="card-text">إتقان مفاهيم الجودة الشاملة وتقنيات التدقيق الداخلي والخارجي.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#courses-quality"> <i class="bi bi-calendar-event"></i> انظر إلى الكورسات </button>
+            <div class="collapse mt-2" id="courses-quality">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-qual1">إدارة الجودة ISO 9001 – دبي – 6 أكتوبر 2025</li>
+                <div class="collapse" id="desc-qual1">
+                  <div class="p-2 text-muted small">شرح نظام ISO لإدارة الجودة وتحقيق رضا العملاء وتحسين الأداء.</div>
+                </div>
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-qual2">التدقيق الداخلي المتقدم – لندن – 13 أكتوبر 2025</li>
+                <div class="collapse" id="desc-qual2">
+                  <div class="p-2 text-muted small">تعلم طرق التدقيق الداخلي المتقدمة واستخدام أدوات التحليل والمراقبة.</div>
+                </div>
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-qual3">تحسين العمليات – الرياض – 20 أكتوبر 2025</li>
+                <div class="collapse" id="desc-qual3">
+                  <div class="p-2 text-muted small">استراتيجيات التحسين المستمر ورفع كفاءة العمليات التشغيلية.</div>
+                </div>
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-qual4">إدارة الشكاوى والتحسين المستمر – الدوحة – 27 أكتوبر 2025</li>
+                <div class="collapse" id="desc-qual4">
+                  <div class="p-2 text-muted small">آليات فعالة لإدارة الشكاوى وتحقيق التحسين المستمر للجودة.</div>
+                </div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- إدارة الموانئ والنقل البحري -->
+      <div class="col">
+        <div class="card h-100 shadow-sm border-0 small">
+          <div class="card-body">
+            <h6 class="card-title fw-bold" style="color:#C8102E;">إدارة الموانئ والنقل البحري</h6>
+            <p class="card-text">تعلم إدارة العمليات اللوجستية في الموانئ والنقل البحري بفعالية.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#courses-maritime"> <i class="bi bi-calendar-event"></i> انظر إلى الكورسات </button>
+            <div class="collapse mt-2" id="courses-maritime">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-mar1">إدارة الشحن البحري – دبي – 5 نوفمبر 2025</li>
+                <div class="collapse" id="desc-mar1">
+                  <div class="p-2 text-muted small">أسس تنظيم عمليات الشحن والتوزيع البحري بكفاءة عالمية.</div>
+                </div>
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-mar2">تشغيل الموانئ الحديثة – سنغافورة – 12 نوفمبر 2025</li>
+                <div class="collapse" id="desc-mar2">
+                  <div class="p-2 text-muted small">إدارة وتكنولوجيا تشغيل الموانئ وخدمات الموانئ الذكية.</div>
+                </div>
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-mar3">القوانين البحرية الدولية – روتردام – 19 نوفمبر 2025</li>
+                <div class="collapse" id="desc-mar3">
+                  <div class="p-2 text-muted small">مفاهيم الاتفاقيات البحرية الدولية والقانون البحري الحديث.</div>
+                </div>
+                <li class="list-group-item" data-bs-toggle="collapse" data-bs-target="#desc-mar4">أمن وسلامة الموانئ – كوالالمبور – 26 نوفمبر 2025</li>
+                <div class="collapse" id="desc-mar4">
+                  <div class="p-2 text-muted small">حماية وتأمين المنشآت والمرافق المينائية وفق المعايير الدولية.</div>
+                </div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section class="py-5 bg-light" id="programs-section-4">
+  <div class="container">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3">
+
+      <!-- برنامج الطاقة والنفط والغاز -->
+      <div class="col">
+        <div class="card h-100 shadow-sm border-0 small">
+          <div class="card-body">
+            <h6 class="card-title fw-bold" style="color:#C8102E;">إدارة الطاقة والنفط والغاز</h6>
+            <p class="card-text">استكشف استراتيجيات إدارة موارد الطاقة والنفط بكفاءة.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#courses-energy">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="courses-energy">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item">
+                  <strong>أساسيات إدارة النفط والغاز – أبوظبي – 2 ديسمبر 2025 – أسبوع</strong><br>
+                  مقدمة في العمليات الأساسية لاستكشاف وإنتاج النفط والغاز.
+                </li>
+                <li class="list-group-item">
+                  <strong>تحليل أسواق الطاقة – لندن – 9 ديسمبر 2025 – أسبوع</strong><br>
+                  تحليل ديناميكيات العرض والطلب وتأثيراتها على الأسعار العالمية.
+                </li>
+                <li class="list-group-item">
+                  <strong>سياسات الطاقة العالمية – كوالالمبور – 16 ديسمبر 2025 – أسبوع</strong><br>
+                  استراتيجيات السياسات الدولية وتأثيرها على استدامة الطاقة.
+                </li>
+                <li class="list-group-item">
+                  <strong>الطاقة البديلة والنفط – باريس – 23 ديسمبر 2025 – أسبوع</strong><br>
+                  دمج مصادر الطاقة البديلة في خطط الطاقة الوطنية.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- برنامج إدارة الموارد البشرية وتطوير المواهب -->
+      <div class="col">
+        <div class="card h-100 shadow-sm border-0 small">
+          <div class="card-body">
+            <h6 class="card-title fw-bold" style="color:#C8102E;">إدارة الموارد البشرية وتطوير المواهب</h6>
+            <p class="card-text">بناء بيئة عمل ناجحة من خلال تطوير مهارات الأفراد واستراتيجيات HR الحديثة.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#courses-hr">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="courses-hr">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item">
+                  <strong>التوظيف الذكي – الرياض – 6 يناير 2026 – أسبوع</strong><br>
+                  استراتيجيات اختيار المرشحين المثاليين باستخدام أدوات التحليل الحديث.
+                </li>
+                <li class="list-group-item">
+                  <strong>إدارة الأداء الوظيفي – دبي – 13 يناير 2026 – أسبوع</strong><br>
+                  تحسين أداء الموظفين وتقييم الأداء المستمر.
+                </li>
+                <li class="list-group-item">
+                  <strong>تحفيز الموظفين وتطويرهم – جدة – 20 يناير 2026 – أسبوع</strong><br>
+                  تقنيات تعزيز ولاء وتحفيز الموظفين في بيئة العمل.
+                </li>
+                <li class="list-group-item">
+                  <strong>القيادة المؤسسية – عمان – 27 يناير 2026 – أسبوع</strong><br>
+                  تطوير القيادات الوسطى لإدارة الفرق بفعالية.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- برنامج الإدارة المالية والمحاسبة -->
+      <div class="col">
+        <div class="card h-100 shadow-sm border-0 small">
+          <div class="card-body">
+            <h6 class="card-title fw-bold" style="color:#C8102E;">الإدارة المالية والمحاسبة</h6>
+            <p class="card-text">فهم أدوات الإدارة المالية الحديثة وتقنيات المحاسبة الاستراتيجية.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#courses-finance">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="courses-finance">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item">
+                  <strong>التخطيط المالي الفعّال – لندن – 3 فبراير 2026 – أسبوع</strong><br>
+                  تطوير خطط مالية تحقق أهداف النمو والاستدامة.
+                </li>
+                <li class="list-group-item">
+                  <strong>محاسبة التكاليف والتحليل المالي – أنقرة – 10 فبراير 2026 – أسبوع</strong><br>
+                  تقييم الأداء المالي وتقليل التكاليف التشغيلية.
+                </li>
+                <li class="list-group-item">
+                  <strong>التقارير المالية الدولية IFRS – دبي – 17 فبراير 2026 – أسبوع</strong><br>
+                  إعداد وقراءة التقارير المالية وفقًا للمعايير الدولية.
+                </li>
+                <li class="list-group-item">
+                  <strong>إدارة الموازنات – بيروت – 24 فبراير 2026 – أسبوع</strong><br>
+                  تقنيات إعداد ومراقبة وتنفيذ الميزانيات المالية.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- برنامج تطوير القيادة والإدارة العليا -->
+      <div class="col">
+        <div class="card h-100 shadow-sm border-0 small">
+          <div class="card-body">
+            <h6 class="card-title fw-bold" style="color:#C8102E;">تطوير القيادة والإدارة العليا</h6>
+            <p class="card-text">تعلم المهارات القيادية والتحليل الاستراتيجي على مستوى الإدارة العليا.</p>
+            <button class="btn btn-outline-danger btn-sm w-100" data-bs-toggle="collapse" data-bs-target="#courses-leadership">
+              <i class="bi bi-calendar-event"></i> انظر إلى الكورسات
+            </button>
+            <div class="collapse mt-2" id="courses-leadership">
+              <ul class="list-group list-group-flush small">
+                <li class="list-group-item">
+                  <strong>القيادة الاستراتيجية – باريس – 2 مارس 2026 – أسبوع</strong><br>
+                  بناء رؤية واضحة وتوجيه المنظمة نحو الأهداف بعيدة المدى.
+                </li>
+                <li class="list-group-item">
+                  <strong>التحول المؤسسي – لندن – 9 مارس 2026 – أسبوع</strong><br>
+                  استراتيجيات التحول المؤسسي وتحقيق التغيير الفعّال.
+                </li>
+                <li class="list-group-item">
+                  <strong>اتخاذ القرار الإداري – دبي – 16 مارس 2026 – أسبوع</strong><br>
+                  أدوات وأساليب صنع القرار في بيئات معقدة.
+                </li>
+                <li class="list-group-item">
+                  <strong>بناء فرق العمل العليا – أنقرة – 23 مارس 2026 – أسبوع</strong><br>
+                  تطوير فرق القيادة والتنسيق الفعّال في الإدارة العليا.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<footer class="text-white pt-5 pb-3 mt-5" style="background-color:#C8102E;">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      <div class="col-md-4 mb-4">
+        <h4 class="fw-bold mb-3">المركز العربي الكندي</h4>
+        <p>منصة تدريبية احترافية تهدف إلى تطوير مهارات القيادة والإدارة وتقديم برامج مخصصة لكافة القطاعات.</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold mb-3">روابط سريعة</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="index.html" class="text-white text-decoration-none">الرئيسية</a></li>
+          <li class="mb-2"><a href="about.html" class="text-white text-decoration-none">من نحن</a></li>
+          <li class="mb-2"><a href="services.html" class="text-white text-decoration-none">برامجنا</a></li>
+          <li class="mb-2"><a href="clients.html" class="text-white text-decoration-none">عملاؤنا</a></li>
+          <li class="mb-2"><a href="blog.html" class="text-white text-decoration-none">المدونة</a></li>
+          <li class="mb-2"><a href="contact.html" class="text-white text-decoration-none">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold mb-3">تواصل معنا</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2">📞 +1 234 567 890</li>
+          <li class="mb-2">✉️can.arab@torontomail.com</li>
+          <li class="mb-2">📍 كندا – تورونتو</li>
+        </ul>
+        <div class="mt-3">
+          <a href="#" class="text-white fs-4 me-3"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white fs-4 me-3"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-white fs-4 me-3"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white fs-4"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="border-light">
+    <p class="text-center mb-0">© 2025 جميع الحقوق محفوظة - المركز العربي الكندي للتدريب والتنمية</p>
+  </div>
+</footer>
+<!-- ملاحظة: تأكد من تضمين Bootstrap JS لتعمل collapse -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
